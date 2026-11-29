@@ -1,0 +1,8 @@
+# declaration	related keys (comma-separated)
+schriefferWolffCrossTerm	SchriefferWolff1966, BravyiDiVincenzoLoss2011
+schriefferWolffSecondMoment	SchriefferWolff1966, BravyiDiVincenzoLoss2011
+schriefferWolffSecondMomentTorus	SchriefferWolff1966, BravyiDiVincenzoLoss2011
+crossTermNeedsTriangleFree	SchriefferWolff1966, BravyiDiVincenzoLoss2011
+schriefferWolffHubbard	SchriefferWolff1966, BravyiDiVincenzoLoss2011
+canonicalAnticommutation	ToobySmith2025Wick
+sortedTupleSignRule	ToobySmith2025Wick
