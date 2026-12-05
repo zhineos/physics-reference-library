@@ -15,9 +15,13 @@ A curated bibliography for exact and strong-coupling work on the Hubbard model, 
 
 ## Formal proofs
 
-The Lean proofs live in their own repositories, each pinned to Lean 4.35.0 and Mathlib, so every release keeps a reproducible build. [`formalizations.md`](formalizations.md) indexes the headline theorems of public releases:
+The Lean proofs live in their own repositories, each pinned to Lean 4.35.0 and Mathlib, so every release keeps a reproducible build. The public releases with machine-checked proofs:
 
 - [`zhineos/hubbard-spectral-moments`](https://github.com/zhineos/hubbard-spectral-moments), release v1.1.0 — 51 theorems for *Spectral Moments of the Projected Hubbard Configuration Graph* ([arXiv:2611.19929](https://arxiv.org/abs/2611.19929); software DOI [10.5281/zenodo.24244236](https://doi.org/10.5281/zenodo.24244236)).
+- [`zhineos/hubbard-graph-theorems`](https://github.com/zhineos/hubbard-graph-theorems), release [v1.0.0](https://github.com/zhineos/hubbard-graph-theorems/tree/v1.0.0) — 83 audited declarations for *Weighted Triangle Identities* and *Excess-Doublon Spectral Selection*; statement-to-proof map in [`EVIDENCE.md`](https://github.com/zhineos/hubbard-graph-theorems/blob/v1.0.0/EVIDENCE.md) (DOI [10.5281/zenodo.24723204](https://doi.org/10.5281/zenodo.24723204)).
+- [`zhineos/interaction-controlled-pair-dynamics`](https://github.com/zhineos/interaction-controlled-pair-dynamics), release [v1.0.0](https://github.com/zhineos/interaction-controlled-pair-dynamics/tree/v1.0.0) — 67 audited declarations for *Interaction-Controlled Pair Dynamics in a Molecular Hubbard Model*; theorem map in [`PAIR_MOTION_VERIFICATION.md`](https://github.com/zhineos/interaction-controlled-pair-dynamics/blob/v1.0.0/bloch_math/lean/PAIR_MOTION_VERIFICATION.md) (DOI [10.5281/zenodo.24863709](https://doi.org/10.5281/zenodo.24863709)).
+
+The headline theorems of hubbard-spectral-moments are indexed line by line in [`formalizations.md`](formalizations.md); the later repositories document their declarations in their own theorem maps.
 
 Further repositories are added as they are released.
 
