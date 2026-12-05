@@ -1,4 +1,42 @@
+# Allowlist: everything is ignored unless a rule below re-admits it.
+# Only bibliographic sources, build scripts and Markdown indexes are public. Documents (PDF, DjVu,
+# EPUB, PostScript, Word, slides), notebooks, data, notes and any new folder stay out by default;
+# to publish a new kind of file, add an explicit rule here.
+*
+
+# Public directories (any other directory, and any subdirectory of these, stays ignored)
+!/sources/
+!/tools/
+!/topics/
+!/literature-audits/
+!/equation-checks/
+
+# Repository files
+!/.gitignore
+!/LICENSE
+!/README.md
+
+# Generated outputs
+!/references.bib
+!/catalog.md
+!/formalizations.md
+
+# Hand-maintained inputs and build scripts
+!/sources/*.bib
+!/sources/*.tsv
+!/tools/*.py
+
+# Indexes and comparisons
+!/topics/*.md
+!/literature-audits/*.md
+!/equation-checks/*.md
+!/equation-checks/*.py
+
+# Never re-admitted, wherever they appear
+*.pdf
+*.djvu
+*.epub
+*.ps
+*.ipynb
 .DS_Store
 __pycache__/
-*.pyc
-graft/
