@@ -22,11 +22,11 @@ Keys refer to [`../references.bib`](../references.bib); see also the [catalog](.
 - `KuboTada1984`: U = infinity series II
 - `VladimirMoskalenko1990`: atomic cumulants and bare vacuum rings through fourth order in Fig. 1 ([original text](https://www.mathnet.ru/eng/tmf5723))
 - `VakaruVladimirMoskalenko1990`: Eq. (40) sums the bare closed-chain class as a Matsubara trace log, not the whole potential ([original text](https://www.mathnet.ru/eng/tmf5948))
-- `Metzner1991`: atomic-limit linked-cluster expansion; §II.A gives the directed-polygon symmetry factor and one-loop sign ([equation-level comparison](../equation-checks/hubbard-polygon-antecedents.md#metzner-the-directed-polygon-rule-in-the-original-text))
+- `Metzner1991`: atomic-limit linked-cluster expansion; §II.A gives the directed-polygon symmetry factor and one-loop sign
 - `ThompsonYangGuttmannSykes1991`: infinite-dimensional high-temperature series, an antecedent of Yang's polygon calculation; equation-level comparison pending
 - `HendersonOitmaaAshley1992`: fcc tables; see [the coefficient check](../equation-checks/henderson-1992.md)
 - `OitmaaHenderson1993`: 10th-order series
-- `Yang1996`: explicit projected even-polygon weights, with fixed walker count and finite-field spin weights; [27 table entries checked](../equation-checks/hubbard-polygon-antecedents.md#yang-the-projected-even-polygon-weight-is-explicit)
+- `Yang1996`: explicit projected even-polygon weights, with fixed walker count and finite-field spin weights
 - `GruberMacrisMessagerUeltschi1997`: static-spin circuit expansion at zero temperature, including contour weights and magnetic flux ([open preprint](https://arxiv.org/abs/cond-mat/9511092))
 - `Fulman2000`: cyclic descent count used in affine shuffles (Corollary 1)
 - `PairaultSenechalTremblay2000`: atomic diagram rules and two-pole propagators with spin-dependent chemical potentials, Apps. A–B ([open preprint](https://arxiv.org/abs/cond-mat/9905242))
@@ -37,5 +37,7 @@ Keys refer to [`../references.bib`](../references.bib); see also the [catalog](.
 - `MoskalenkoDohotaruCebotari2010`: coupling integration and bare-ring weights \(1/r\), §III and Fig. 3 ([open preprint](https://arxiv.org/abs/1001.1647))
 - `Perepelitsky2013`: all-order projected diagram rules and single-loop fermion sign
 - `ZhangWeng2014`: closed-path Hubbard expansion with time-integral weights and fermion permutation signs, for real nearest-neighbor hopping on bipartite lattices ([open preprint](https://arxiv.org/abs/1406.6867))
+- `QianZhang2020`: signed Eulerian coefficients for one-body many-electron moments (reported §6.2.4 and Table 6.1; original-text recheck pending)
+- `AdibiKoch2022`, `AdibiKoch2023`, `AdibiKoch2024`, `AdibiKoch2025`: conference abstracts on Slater-determinant traces, permutation cycles, descent or ascent statistics and occupation factors
 - `SinghOitmaa2022`: SU(N) strong-coupling expansions
 - `Bradley2023`: triangular-lattice series; supplement tables pending
